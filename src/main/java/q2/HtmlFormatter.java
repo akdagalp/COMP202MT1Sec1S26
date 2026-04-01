@@ -11,7 +11,7 @@ public class HtmlFormatter implements ReportFormatter {
     @Override
     public String formatBody(String content) {
         // TODO: Return content wrapped in <p> tags
-        return "";
+        return "Header";
     }
 
     @Override

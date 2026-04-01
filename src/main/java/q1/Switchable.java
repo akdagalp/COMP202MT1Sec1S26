@@ -4,4 +4,20 @@ package q1;
 
 
 public interface Switchable {
-}
+abstract class Device implements SmartDevice {
+
+    @Override
+    public abstract void turnOn() ;
+
+
+    @Override
+    public void playMusic() {
+
+    }
+
+    public void turnOff() {
+
+    }
+}}
+
+

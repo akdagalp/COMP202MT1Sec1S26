@@ -1,7 +1,10 @@
 package q3;
 
-public class MilkDecorator {
+import java.io.PrintStream;
 
-    // TODO:
+public class MilkDecorator {
+    public void Milk(){
+        System.out.println("Latte, Milk");
+    }
 // Append ", Milk" to the description
 }

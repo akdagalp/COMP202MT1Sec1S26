@@ -7,6 +7,6 @@ public class CoffeeFactory {
         // Return corresponding Coffee object:
         // "ESPRESSO", "LATTE", "CAPPUCCINO"
         // Throw IllegalArgumentException for invalid types
-        return null;
+        return Espresso;
     }
 }
